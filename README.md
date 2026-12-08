@@ -1,8 +1,8 @@
-# siuu3p.github.io
+# dldionisio.github.io
 
 Portfolio of Dennis Dionisio, Remote Operations & Automation Specialist.
 
-Live: https://siuu3p.github.io
+Live: https://dldionisio.github.io
 
 - `site.json`: all page content
 - `public/img/`: headshot and project screenshots
