@@ -1,7 +1,7 @@
 {
   "name": "Dennis Dionisio",
   "tagline": "Remote Operations & Automation Specialist",
-  "description": "Dennis Dionisio helps remote teams with admin, data operations and workflow automation using Excel, Google Sheets, n8n, Zapier and Notion.",
+  "description": "Dennis Dionisio builds workflow automations for remote teams with n8n, Zapier, Google Sheets and Notion, backed by about 10 years in operations.",
   "lang": "en",
   "preset": "clinical-clean",
   "url": "https://dldionisio.github.io",
@@ -19,7 +19,7 @@
     "same_as": ["https://www.linkedin.com/in/dldionisio", "https://github.com/siuu3p"]
   },
   "footer": {
-    "text": "Admin, data operations and workflow automation for remote teams. Iloilo City, Philippines (UTC+8).",
+    "text": "Workflow automation and operations support for remote teams. Iloilo City, Philippines (UTC+8).",
     "columns": [
       {"title": "Site", "links": [
         {"label": "Work", "href": "/#work"},
@@ -42,8 +42,8 @@
         {
           "type": "hero",
           "eyebrow": "Remote Operations & Automation",
-          "headline": "Admin, data operations and workflow automation for remote teams",
-          "subhead": "I'm Dennis, a Computer Engineering graduate with about 10 years of operations and program coordination. I keep teams accurate and organized with spreadsheets, n8n, Zapier and Notion.",
+          "headline": "Workflow automation from someone who has run the operations",
+          "subhead": "I'm Dennis. I build n8n and Zapier automations that take repetitive work off a team's plate. After about 10 years in operations, I start with how the work actually gets done.",
           "cta": {"label": "See my work", "href": "#work"},
           "cta_secondary": {"label": "Get in touch", "href": "#contact"},
           "note": "Iloilo City, Philippines (UTC+8). Available for US, UK and AU hours.",
@@ -63,15 +63,18 @@
           "id": "work",
           "eyebrow": "Portfolio",
           "title": "Selected work",
-          "intro": "Each project shows the problem, what I built, the tools I used and the results.",
+          "intro": "Automations first, then the dashboards, systems and apps around them. Case studies show the problem, what I built and the results.",
           "variant": "cards",
           "columns": 3,
           "items": [
-            {"title": "Workers' Comp RFA Form Filler", "text": "Fills the 70-field California DWC RFA PDF entirely in the browser, so no patient data leaves the computer. [Read the case study](/work/rfa-form-filler)"},
-            {"title": "Iloilo City Load Dropping Map", "text": "197 outages across 31 feeders, replayed on a live map with a heatmap of all 180 barangays. [Read the case study](/work/iloilo-load-dropping-map)"},
+            {"title": "WhatsApp Lead Bot", "text": "A demo n8n bot that answers from an FAQ, understands voice notes, logs leads in Airtable and hands off to a person. [Read the case study](/work/whatsapp-lead-bot)"},
             {"title": "Lead Intake Automation", "text": "An n8n workflow that cleans each lead, checks for duplicates, logs it to Sheets and Notion, and replies by Gmail. [Read the case study](/work/lead-intake-automation)"},
+            {"title": "Workers' Comp RFA Form Filler", "text": "Fills the 70-field California DWC RFA PDF entirely in the browser, so no patient data leaves the computer. [Read the case study](/work/rfa-form-filler)"},
+            {"title": "AI Customer Support Agent", "text": "Drafts support replies from a Notion knowledge base. Refunds and unsure answers go to Slack for approval first. [See the workflow](https://github.com/siuu3p/n8n-workflows/tree/main/ai-customer-support-agent)"},
+            {"title": "Competitive Pricing Alerts", "text": "Checks competitor pricing daily and alerts by Slack and email on a change. [See the workflow](https://github.com/siuu3p/n8n-workflows/tree/main/competitive-pricing-intelligence)"},
             {"title": "Operations KPI Dashboard", "text": "A one-page Google Sheets dashboard for a small café: sales, average order value, daily targets and four charts. [Read the case study](/work/operations-kpi-dashboard)"},
             {"title": "Notion Operations Hub", "text": "Linked Projects, Tasks, SOP Library and Meeting Notes databases with progress rollups and due-date formulas. [Read the case study](/work/notion-operations-hub)"},
+            {"title": "Iloilo City Load Dropping Map", "text": "197 outages across 31 feeders, replayed on a live map with a heatmap of all 180 barangays. [Read the case study](/work/iloilo-load-dropping-map)"},
             {"title": "Café POS System", "text": "A point-of-sale web app for small cafés with an order-completed webhook for n8n or Zapier. In progress. [Read the case study](/work/cafe-pos-system)"}
           ]
         },
@@ -88,7 +91,7 @@
           "reverse": true,
           "eyebrow": "Services",
           "title": "What I can help with",
-          "body": "- Admin and virtual assistant support\n- Data entry, cleanup and quality checks (50 WPM, Excel and Google Sheets)\n- Workflow automation with n8n and Zapier\n- CRM and database cleanup\n- SOP writing and process documentation\n- Notion systems for teams and programs\n- AI data annotation and review",
+          "body": "- Workflow automation with n8n and Zapier\n- AI assistants with a person in the loop\n- Google Sheets dashboards and Notion systems\n- CRM and database cleanup\n- SOP writing and process documentation\n- Data entry and quality checks (50 WPM, Excel and Google Sheets)\n- Admin and virtual assistant support\n- AI data annotation and review",
           "cta": {"label": "See all services", "href": "/services"},
           "panel": {"value": "1 day", "label": "I reply to new enquiries within one business day."}
         },
@@ -97,7 +100,7 @@
           "id": "contact",
           "eyebrow": "Get in touch",
           "title": "Let's work together",
-          "text": "I'm open to remote admin, data operations, operations support and workflow automation roles. [View my resume (PDF)](https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/)",
+          "text": "I'm open to remote workflow automation, operations support, data operations and admin roles. [View my resume (PDF)](https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/)",
           "email": "dldionisio03@gmail.com",
           "phone": "+63 906 412 0339",
           "hours": "Iloilo City, Philippines (UTC+8). Available for US, UK or AU business hours. WhatsApp on the number above.",
@@ -120,13 +123,12 @@
         {
           "type": "text",
           "title": "Background",
-          "body": "I'm a Computer Engineering graduate with about 10 years of experience in program coordination, operations and community development. I set up a consumers cooperative's daily operations from scratch and served as its General Manager, then spent four years coordinating programs, partners and training for a foundation. Now I bring that operations experience to remote work, using advanced Excel and Google Sheets, n8n and Zapier automation, and Notion to keep work accurate, organized and running smoothly.\n\nI'm looking for a long-term remote role in admin support, data operations or workflow automation, ideally with a small team or startup in the US, UK or Australia. I do my best work where responsibilities are clearly written down, accuracy matters, and there's room to keep improving how things get done."
+          "body": "I'm a Computer Engineering graduate with about 10 years of experience in program coordination, operations and community development. I set up a consumers cooperative's daily operations from scratch and served as its General Manager, then spent four years coordinating programs, partners and training for a foundation. Now I bring that operations experience to remote work, using advanced Excel and Google Sheets, n8n and Zapier automation, and Notion to keep work accurate, organized and running smoothly.\n\nI'm looking for a long-term remote role in workflow automation, operations or data support, ideally with a small team or startup in the US, UK or Australia. I do my best work where responsibilities are clearly written down, accuracy matters, and there's room to keep improving how things get done."
         },
         {
           "type": "text",
           "id": "experience",
           "title": "Experience",
-          
           "body": "### Basketball Video Analyst (Contractor)\nFull Court Analytics (Remote), Oct 2026 to present\n\n- Break down full games in a web-based annotation tool, logging stats, lineups and substitutions\n- Deliver each breakdown within a 24-hour turnaround\n- Receive and apply reviewer feedback through Slack\n\n### Program Coordinator\nLive Christ Share Christ Foundation Inc. (Live the Word), Jan 2022 to Jun 2026\n\n- Coordinated an 8-person team and led the monthly team alignment\n- Managed 20+ partner relationships, keeping donation records and communication logs up to date\n- Created training materials and ran train-the-trainer sessions, reaching more than 1,000 participants\n- Delivered talks to groups ranging from a dozen to over a thousand people\n- Set up stakeholder meetings and led an event with more than 300 attendees\n- Managed the team's social media and website with a content calendar, and reported engagement insights for mid-year and year-end evaluations\n\n### General Manager\nNo One in Need Consumers Cooperative, Jun 2020 to Mar 2021\n\n- Helped set up the cooperative and built its daily operations\n- Served 100 members and built the member database\n- Handled inventory, sales, invoicing and procurement\n- Negotiated with suppliers by message and phone\n- Presented operations reports at the general assembly\n\n### Community Development Officer\nNo One in Need Foundation Inc., Jul 2016 to Dec 2021\n\n- Coordinated with 10 to 50 communities, barangays and stakeholders on community programs\n- Handled time-sensitive field work with local government units, general operations and program reporting\n- Designed Canva posters, graphics and announcements, and managed the foundation's social media and website"
         },
         {
@@ -147,7 +149,6 @@
           "title": "What I work with",
           "variant": "cards",
           "columns": 3,
-          
           "items": [
             {"title": "Spreadsheets and data", "text": "Advanced Excel and Google Sheets: pivot tables, XLOOKUP, INDEX-MATCH, data validation. Data entry (50 WPM), cleanup and records. Tableau. Xero (L1 Certified)."},
             {"title": "Automation", "text": "n8n and Zapier: webhooks, JSON, OAuth connections. n8n connected to Google Sheets, Gmail and the Notion API, with error alerts."},
@@ -168,7 +169,7 @@
     {
       "path": "/services",
       "title": "Services | Dennis Dionisio",
-      "description": "Admin support, data entry and quality, workflow automation, CRM cleanup, SOP writing and Notion systems for remote teams.",
+      "description": "Workflow automation, CRM cleanup, SOP writing, Notion systems, data quality and admin support for remote teams.",
       "blocks": [
         {
           "type": "hero",
@@ -182,25 +183,24 @@
           "variant": "rows",
           "title": "Six kinds of work I take off your desk",
           "items": [
-            {"title": "Admin and virtual assistant support", "text": "Inboxes, calendars, scheduling, data entry, document preparation and day-to-day follow-ups, so your team can focus on its core work."},
-            {"title": "Data entry and data quality", "text": "Entering, cleaning and checking data in Excel and Google Sheets, with validation, lookups and pivot tables to catch errors."},
-            {"title": "Workflow automation", "text": "Repetitive tasks automated with n8n and Zapier: forms, email, Google Sheets and Notion connected so updates flow without copy-pasting."},
+            {"title": "Workflow automation", "text": "Repetitive tasks automated with n8n and Zapier: forms, email, chat, Google Sheets and Notion connected so updates flow without copy-pasting, with AI steps where they help."},
             {"title": "CRM and database cleanup", "text": "Duplicates removed, fields standardized and data organized. I have kept records for a 100-member cooperative and 20+ partners."},
+            {"title": "Notion systems", "text": "Notion workspaces for task tracking, SOP libraries, meeting notes and project management, set up to fit how your team works."},
             {"title": "SOP writing", "text": "The way your team works, turned into clear step-by-step SOPs with checklists, so new team members get up to speed faster."},
-            {"title": "Notion systems", "text": "Notion workspaces for task tracking, SOP libraries, meeting notes and project management, set up to fit how your team works."}
+            {"title": "Data entry and data quality", "text": "Entering, cleaning and checking data in Excel and Google Sheets, with validation, lookups and pivot tables to catch errors."},
+            {"title": "Admin and virtual assistant support", "text": "Inboxes, calendars, scheduling, data entry, document preparation and day-to-day follow-ups, so your team can focus on its core work."}
           ]
         },
         {
           "type": "features",
           "variant": "plain",
-          
           "eyebrow": "Ways to work together",
           "title": "Pick the setup that fits",
           "intro": "I work fully remote from Iloilo City (UTC+8) and keep in touch through Slack, email or Zoom.",
           "items": [
             {"title": "Full-time remote role", "text": "40 hours a week as part of your team, covering US, UK or AU business hours."},
-            {"title": "Part-time support", "text": "A set number of hours each week for admin, data or automation work."},
-            {"title": "One-off projects", "text": "A single fixed piece of work, like a database cleanup, an n8n or Zapier workflow, an SOP pack or a Notion workspace."}
+            {"title": "Part-time support", "text": "A set number of hours each week for automation, data or admin work."},
+            {"title": "One-off projects", "text": "A single fixed piece of work, like an n8n or Zapier workflow, a database cleanup, an SOP pack or a Notion workspace."}
           ]
         },
         {
@@ -208,6 +208,51 @@
           "title": "Let's talk",
           "text": "Send me a short note about what you need, and I'll reply within one business day.",
           "cta": {"label": "Email me", "href": "mailto:dldionisio03@gmail.com"}
+        }
+      ]
+    },
+    {
+      "path": "/work/whatsapp-lead-bot",
+      "title": "WhatsApp Lead Bot | Dennis Dionisio",
+      "description": "A demo n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs leads in Airtable and hands off to a person.",
+      "blocks": [
+        {
+          "type": "hero",
+          "compact": true,
+          "eyebrow": "Case study: Automation (demo)",
+          "headline": "WhatsApp Lead Bot (n8n, Gemini and Airtable)",
+          "subhead": "An n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs every lead in Airtable, and hands the chat to a person when the bot shouldn't answer.",
+          "cta": {"label": "Workflow file and setup guide", "href": "https://github.com/siuu3p/n8n-workflows/tree/main/whatsapp-lead-bot"},
+          "note": "Demo with a made-up visa agency's FAQ. Built with AI assistance."
+        },
+        {
+          "type": "split",
+          "title": "The problem",
+          "body": "When customers message on WhatsApp, someone has to answer the same questions again and again, listen to voice notes, and copy each new lead into a tracker.\n\nA bot can help, but only if it knows when to stop. A wrong answer about a fee is worse than a slow one.",
+          "panel": {"value": "~10 sec", "label": "to answer a text question in a single test run."}
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "title": "What I built",
+          "body": "A 22-node n8n workflow that handles each WhatsApp message:\n\n- Reads text, and transcribes voice notes with Google Gemini\n- Finds the customer by phone number, so there is one card per person\n- Answers only from the FAQ, and remembers the last 10 exchanges\n- Logs the conversation and the service they asked about in Airtable\n- Hands off to a person when it shouldn't answer, then stays quiet until someone turns it back on",
+          "image": {"src": "img/whatsapp-bot-workflow.jpg", "alt": "The WhatsApp Lead Bot on the n8n canvas, shown in two rows. The first half receives and cleans the message, the second half answers or hands off."}
+        },
+        {
+          "type": "text",
+          "title": "How it works",
+          "body": "Message received, voice note transcribed if needed, phone number looked up in Airtable. If a person is already handling the chat, the bot stops. If not, the AI agent either answers and moves the card to In progress, or moves it to Needs agent, pauses itself and tells the customer a person will reply.\n\n### Tools\nn8n, WhatsApp, Google Gemini and Airtable. An optional Gmail alert for handoffs is included but turned off."
+        },
+        {
+          "type": "text",
+          "title": "Results",
+          "body": "Tested on December 23, 2026 with a WhatsApp test number and a live Airtable base. Each case was run once:\n\n1. Text question about a Japan visa: answered in about 10 seconds\n2. Voice note asking for a Japan tourist visa: understood and answered in about 13 seconds, but it misspelled the customer's name\n3. \"Can I talk to a human?\": handed off and bot paused in about 6 seconds\n4. Question about required documents: answered from the FAQ\n5. Question about the fee: handed to a person, bot paused\n\nThe first three ran with an earlier sample FAQ. The Gmail alert was not tested."
+        },
+        {
+          "type": "cta",
+          "title": "See more of my work",
+          "text": "Automation, dashboards, Notion systems and web apps.",
+          "cta": {"label": "Back to all work", "href": "/#work"}
         }
       ]
     },
@@ -248,7 +293,6 @@
         {
           "type": "text",
           "title": "Results",
-          
           "body": "- Tested with dummy data: all 70 values landed in the correct PDF fields, and the page made no outside network requests\n- Found and fixed two issues during testing: a field-length limit in the PDF, and an input-naming bug that shifted values into the wrong fields\n- Delivered to the client as a single file through Google Drive\n- Key lesson: check vendor data retention before sending sensitive data through automation tools"
         },
         {
@@ -300,7 +344,6 @@
         {
           "type": "text",
           "title": "Tools and results",
-          
           "body": "### Tools\nLeaflet with Esri satellite imagery, PSA barangay boundaries and OpenStreetMap substations. Python (build script and importer, standard library only). Excel, Google Forms and Sheets. Claude Code. GitHub Pages.\n\n### Results\n- 197 outages across 31 feeders mapped to all 180 barangays\n- One self-contained file that works offline, except for web fonts\n- Live and public on GitHub Pages"
         },
         {
@@ -345,7 +388,6 @@
         {
           "type": "text",
           "title": "Results",
-          
           "body": "Tested with three cases, all passing:\n\n1. New lead with a low budget: sheet row, Notion page and auto-reply, with no owner alert\n2. New lead with a high budget: the same, plus the owner alert\n3. Repeat email: a sheet row flagged as a duplicate only"
         },
         {
@@ -392,7 +434,6 @@
         {
           "type": "text",
           "title": "Results",
-          
           "body": "- Every figure was checked against an independent calculation of the same sample data: total sales, order count, items sold, category totals and days on target all matched\n- With the sample target of $25 per day, the dashboard shows 15 of 31 days on target (48.4%), with coffee making up 54.8% of sales"
         },
         {
@@ -439,7 +480,6 @@
         {
           "type": "text",
           "title": "Results",
-          
           "body": "- The sample hub has 4 projects, 9 tasks, 4 SOPs and a meeting template, with every task linked to a project\n- The SOPs are based on processes I ran as a Program Coordinator: partner records, donation logs and train-the-trainer sessions"
         },
         {
@@ -487,7 +527,6 @@
         {
           "type": "text",
           "title": "Results so far",
-          
           "body": "- Tested end to end: install, database setup, production build, and a smoke test covering first-admin setup, adding a product, placing an order and the dashboard\n- Deployed and live on Render with a PostgreSQL database"
         },
         {
@@ -536,7 +575,6 @@
         {
           "type": "text",
           "title": "Status and results",
-          
           "body": "The site is live with its first approved guide (November 15, 2026, Thirty-third Sunday in Ordinary Time).\n\n- A full year of Sunday guides drafted ahead of time, so the group always has next week's guide ready\n- A human review step on every guide: nothing AI-drafted goes public unchecked\n\n### Tools\nClaude Code (skill and scheduled cloud routine), Google Drive connector, Cloudflare Pages."
         },
         {
@@ -547,5 +585,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ui": {"email_us": "Email me"}
 }

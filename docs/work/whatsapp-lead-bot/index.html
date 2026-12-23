@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp Lead Bot | Dennis Dionisio</title>
+<meta name="description" content="A demo n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs leads in Airtable and hands off to a person.">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1A1D" media="(prefers-color-scheme: dark)">
+<meta name="generator" content="ship-it build_site.py 2.0.0">
+<link rel="canonical" href="https://dldionisio.github.io/work/whatsapp-lead-bot/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css?v=b3653524">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dennis Dionisio">
+<meta property="og:title" content="WhatsApp Lead Bot | Dennis Dionisio">
+<meta property="og:description" content="A demo n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs leads in Airtable and hands off to a person.">
+<meta property="og:url" content="https://dldionisio.github.io/work/whatsapp-lead-bot/">
+<meta property="og:image" content="https://dldionisio.github.io/img/loadmap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WhatsApp Lead Bot | Dennis Dionisio">
+<meta name="twitter:description" content="A demo n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs leads in Airtable and hands off to a person.">
+<meta name="twitter:image" content="https://dldionisio.github.io/img/loadmap.jpg">
+<script>document.documentElement.classList.add('js');document.addEventListener('DOMContentLoaded',function(){var b=document.querySelector('[data-nav-toggle]'),n=document.getElementById('site-nav');if(!b||!n)return;function s(o){b.setAttribute('aria-expanded',o?'true':'false');n.classList.toggle('is-open',o)}b.addEventListener('click',function(){s(b.getAttribute('aria-expanded')!=='true')});n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){s(false);b.focus()}})})</script>
+</head>
+<body class="decor-wash">
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13.5 6l6 6-6 6"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="../../">Dennis Dionisio</a>
+    
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">Menu</span>
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../../#work">Work</a></li>
+        <li><a href="../../services/">Services</a></li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+        
+      </ul>
+      <a class="btn btn--primary btn--sm" href="https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/">Resume (PDF)</a>
+    </nav>
+    
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="block block-hero tone-default is-compact" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Case study: Automation (demo)</p>
+      <h1 class="hero-title">WhatsApp Lead Bot (n8n, Gemini and Airtable)</h1>
+      <p class="lead">An n8n workflow that answers WhatsApp customers from an FAQ, understands voice notes, logs every lead in Airtable, and hands the chat to a person when the bot shouldn't answer.</p>
+      
+      <div class="actions">
+        <a class="btn btn--primary" href="https://github.com/siuu3p/n8n-workflows/tree/main/whatsapp-lead-bot">Workflow file and setup guide<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        
+      </div>
+      
+      <p class="note">Demo with a made-up visa agency's FAQ. Built with AI assistance.</p>
+    </div>
+    
+  </div>
+</section>
+
+<section class="block block-split tone-surface" id="split" aria-labelledby="split-title">
+  <div class="container split has-media">
+    <div class="split-copy">
+      
+      <h2 id="split-title">The problem</h2>
+      <div class="prose"><p>When customers message on WhatsApp, someone has to answer the same questions again and again, listen to voice notes, and copy each new lead into a tracker.</p><p>A bot can help, but only if it knows when to stop. A wrong answer about a fee is worse than a slow one.</p></div>
+      
+      
+    </div>
+    
+    
+    <aside class="split-panel">
+      <p class="panel-value">~10 sec</p>
+      <p class="panel-label">to answer a text question in a single test run.</p>
+    </aside>
+    
+  </div>
+</section>
+
+<section class="block block-split tone-default" id="split-2" aria-labelledby="split-2-title">
+  <div class="container split is-reverse has-media">
+    <div class="split-copy">
+      
+      <h2 id="split-2-title">What I built</h2>
+      <div class="prose"><p>A 22-node n8n workflow that handles each WhatsApp message:</p><ul><li>Reads text, and transcribes voice notes with Google Gemini</li><li>Finds the customer by phone number, so there is one card per person</li><li>Answers only from the FAQ, and remembers the last 10 exchanges</li><li>Logs the conversation and the service they asked about in Airtable</li><li>Hands off to a person when it shouldn't answer, then stays quiet until someone turns it back on</li></ul></div>
+      
+      
+    </div>
+    <figure class="split-media"><img src="../../img/whatsapp-bot-workflow.jpg?v=50581894" alt="The WhatsApp Lead Bot on the n8n canvas, shown in two rows. The first half receives and cleans the message, the second half answers or hands off." width="1080" height="810" loading="lazy" decoding="async"></figure>
+    
+  </div>
+</section>
+
+<section class="block block-text tone-surface" id="text" aria-labelledby="text-title">
+  <div class="container text-wrap">
+    
+    <h2 id="text-title">How it works</h2>
+    <div class="prose"><p>Message received, voice note transcribed if needed, phone number looked up in Airtable. If a person is already handling the chat, the bot stops. If not, the AI agent either answers and moves the card to In progress, or moves it to Needs agent, pauses itself and tells the customer a person will reply.</p><h3>Tools</h3><p>n8n, WhatsApp, Google Gemini and Airtable. An optional Gmail alert for handoffs is included but turned off.</p></div>
+  </div>
+</section>
+
+<section class="block block-text tone-default" id="text-2" aria-labelledby="text-2-title">
+  <div class="container text-wrap">
+    
+    <h2 id="text-2-title">Results</h2>
+    <div class="prose"><p>Tested on December 23, 2026 with a WhatsApp test number and a live Airtable base. Each case was run once:</p><ol><li>Text question about a Japan visa: answered in about 10 seconds</li><li>Voice note asking for a Japan tourist visa: understood and answered in about 13 seconds, but it misspelled the customer's name</li><li>"Can I talk to a human?": handed off and bot paused in about 6 seconds</li><li>Question about required documents: answered from the FAQ</li><li>Question about the fee: handed to a person, bot paused</li></ol><p>The first three ran with an earlier sample FAQ. The Gmail alert was not tested.</p></div>
+  </div>
+</section>
+
+<section class="block block-cta tone-accent" id="cta" aria-labelledby="cta-title">
+  <div class="container cta">
+    <div class="cta-copy">
+      <h2 id="cta-title">See more of my work</h2>
+      <p class="lead">Automation, dashboards, Notion systems and web apps.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn--inverse" href="../../#work">Back to all work<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="brand">Dennis Dionisio</p>
+        <p class="footer-text">Workflow automation and operations support for remote teams. Iloilo City, Philippines (UTC+8).</p>
+        
+        <ul class="footer-contact">
+          <li><a href="mailto:dldionisio03@gmail.com">dldionisio03@gmail.com</a></li>
+          
+        </ul>
+        
+      </div>
+      
+      <nav class="footer-col" aria-label="Site">
+        <h2 class="footer-title">Site</h2>
+        <ul>
+          <li><a href="../../#work">Work</a></li>
+          <li><a href="../../services/">Services</a></li>
+          <li><a href="../../about/">About</a></li>
+          <li><a href="../../#contact">Contact</a></li>
+          
+        </ul>
+      </nav>
+      
+    </div>
+    <div class="footer-base">
+      <p>&copy; 2026 Dennis Dionisio</p>
+      
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/dldionisio">LinkedIn</a></li>
+        <li><a href="https://github.com/siuu3p">GitHub</a></li>
+        <li><a href="mailto:dldionisio03@gmail.com">Email</a></li>
+        
+      </ul>
+      
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
