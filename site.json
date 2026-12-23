@@ -12,7 +12,7 @@
     {"label": "About", "href": "/about"},
     {"label": "Contact", "href": "/#contact"}
   ],
-  "nav_cta": {"label": "Resume (PDF)", "href": "https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/"},
+  "nav_cta": {"label": "Resume (PDF)", "href": "/DennisDionisio_Resume.pdf"},
   "business": {
     "type": "ProfessionalService",
     "email": "dldionisio03@gmail.com",
@@ -100,7 +100,7 @@
           "id": "contact",
           "eyebrow": "Get in touch",
           "title": "Let's work together",
-          "text": "I'm open to remote workflow automation, operations support, data operations and admin roles. [View my resume (PDF)](https://drive.google.com/file/d/1HQTvtf0dCeTZr00qHMXuj3umdAXq-inb/)",
+          "text": "I'm open to remote workflow automation, operations support, data operations and admin roles. [View my resume (PDF)](/DennisDionisio_Resume.pdf)",
           "email": "dldionisio03@gmail.com",
           "phone": "+63 906 412 0339",
           "hours": "Iloilo City, Philippines (UTC+8). Available for US, UK or AU business hours. WhatsApp on the number above.",
@@ -118,12 +118,12 @@
           "compact": true,
           "eyebrow": "About",
           "headline": "Ten years of operations, now for remote teams",
-          "subhead": "I set up a cooperative's daily operations from scratch, then spent four years coordinating programs, partners and training for a foundation."
+          "subhead": "I helped set up a cooperative's daily operations, then spent four years coordinating programs, partners and training for a foundation."
         },
         {
           "type": "text",
           "title": "Background",
-          "body": "I'm a Computer Engineering graduate with about 10 years of experience in program coordination, operations and community development. I set up a consumers cooperative's daily operations from scratch and served as its General Manager, then spent four years coordinating programs, partners and training for a foundation. Now I bring that operations experience to remote work, using advanced Excel and Google Sheets, n8n and Zapier automation, and Notion to keep work accurate, organized and running smoothly.\n\nI'm looking for a long-term remote role in workflow automation, operations or data support, ideally with a small team or startup in the US, UK or Australia. I do my best work where responsibilities are clearly written down, accuracy matters, and there's room to keep improving how things get done."
+          "body": "I'm a Computer Engineering graduate with about 10 years of experience in program coordination, operations and community development. I helped set up a consumers cooperative's daily operations and served as its General Manager, then spent four years coordinating programs, partners and training for a foundation. Now I bring that operations experience to remote work, using advanced Excel and Google Sheets, n8n and Zapier automation, and Notion to keep work accurate, organized and running smoothly.\n\nI'm looking for a long-term remote role in workflow automation, operations or data support, ideally with a small team or startup in the US, UK or Australia. I do my best work where responsibilities are clearly written down, accuracy matters, and there's room to keep improving how things get done."
         },
         {
           "type": "text",
