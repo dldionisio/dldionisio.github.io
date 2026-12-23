@@ -75,7 +75,7 @@
             {"title": "Operations KPI Dashboard", "text": "A one-page Google Sheets dashboard for a small café: sales, average order value, daily targets and four charts. [Read the case study](/work/operations-kpi-dashboard)"},
             {"title": "Notion Operations Hub", "text": "Linked Projects, Tasks, SOP Library and Meeting Notes databases with progress rollups and due-date formulas. [Read the case study](/work/notion-operations-hub)"},
             {"title": "Iloilo City Load Dropping Map", "text": "197 outages across 31 feeders, replayed on a live map with a heatmap of all 180 barangays. [Read the case study](/work/iloilo-load-dropping-map)"},
-            {"title": "Café POS System", "text": "A point-of-sale web app for small cafés with an order-completed webhook for n8n or Zapier. In progress. [Read the case study](/work/cafe-pos-system)"}
+            {"title": "Café POS System", "text": "A point-of-sale app for small cafés with an order webhook for n8n or Zapier. [Try the live demo](https://cafe-pos-7xli.onrender.com/) or [read the case study](/work/cafe-pos-system)"}
           ]
         },
         {
@@ -498,12 +498,12 @@
         {
           "type": "hero",
           "compact": true,
-          "eyebrow": "Case study: Web App (in progress)",
+          "eyebrow": "Case study: Web App",
           "headline": "Café POS System (Web App and n8n Webhook)",
           "subhead": "A full-stack point-of-sale app for small cafés with PIN sign-in, orders, refunds, loyalty records, a sales dashboard, and an order-completed webhook for n8n or Zapier.",
           "cta": {"label": "Live demo", "href": "https://cafe-pos-7xli.onrender.com/"},
           "cta_secondary": {"label": "View the code", "href": "https://github.com/siuu3p/Cafe-POS-System"},
-          "note": "Free hosting, so the first load can take up to a minute. Built with AI assistance."
+          "note": "Click Try the demo, no PIN needed. First load can take a minute. Built with AI assistance."
         },
         {
           "type": "split",
@@ -526,7 +526,7 @@
         },
         {
           "type": "text",
-          "title": "Results so far",
+          "title": "Results",
           "body": "- Tested end to end: install, database setup, production build, and a smoke test covering first-admin setup, adding a product, placing an order and the dashboard\n- Deployed and live on Render with a PostgreSQL database"
         },
         {
